@@ -140,6 +140,41 @@ public class ModCreativeModeTabs {
                                 output.accept(ModBlocks.AMETHYST_AMBER);
                                 output.accept(ModItems.AMETHYST_ACORN);
                                 output.accept(ModItems.AMETHYST_RESIN);
+
+                                output.accept(ModBlocks.TIN_SAPLING);
+                                output.accept(ModBlocks.TIN_LOG);
+                                output.accept(ModBlocks.TIN_LEAVES);
+                                output.accept(ModBlocks.TIN_AMBER);
+                                output.accept(ModItems.TIN_ACORN);
+                                output.accept(ModItems.TIN_RESIN);
+
+                                output.accept(ModBlocks.LEAD_SAPLING);
+                                output.accept(ModBlocks.LEAD_LOG);
+                                output.accept(ModBlocks.LEAD_LEAVES);
+                                output.accept(ModBlocks.LEAD_AMBER);
+                                output.accept(ModItems.LEAD_ACORN);
+                                output.accept(ModItems.LEAD_RESIN);
+
+                                output.accept(ModBlocks.OSMIUM_SAPLING);
+                                output.accept(ModBlocks.OSMIUM_LOG);
+                                output.accept(ModBlocks.OSMIUM_LEAVES);
+                                output.accept(ModBlocks.OSMIUM_AMBER);
+                                output.accept(ModItems.OSMIUM_ACORN);
+                                output.accept(ModItems.OSMIUM_RESIN);
+
+                                output.accept(ModBlocks.URANIUM_SAPLING);
+                                output.accept(ModBlocks.URANIUM_LOG);
+                                output.accept(ModBlocks.URANIUM_LEAVES);
+                                output.accept(ModBlocks.URANIUM_AMBER);
+                                output.accept(ModItems.URANIUM_ACORN);
+                                output.accept(ModItems.URANIUM_RESIN);
+
+                                output.accept(ModBlocks.FLUORITE_SAPLING);
+                                output.accept(ModBlocks.FLUORITE_LOG);
+                                output.accept(ModBlocks.FLUORITE_LEAVES);
+                                output.accept(ModBlocks.FLUORITE_AMBER);
+                                output.accept(ModItems.FLUORITE_ACORN);
+                                output.accept(ModItems.FLUORITE_RESIN);
                             })
                                 .build());
 

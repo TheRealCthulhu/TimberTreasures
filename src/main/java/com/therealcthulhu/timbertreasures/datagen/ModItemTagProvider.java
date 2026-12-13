@@ -38,6 +38,11 @@ public class ModItemTagProvider extends ItemTagsProvider {
                 .add(ModBlocks.QUARTZ_LOG.get().asItem())
                 .add(ModBlocks.LAPIS_LOG.get().asItem())
                 .add(ModBlocks.AMETHYST_LOG.get().asItem())
+                .add(ModBlocks.TIN_LOG.get().asItem())
+                .add(ModBlocks.LEAD_LOG.get().asItem())
+                .add(ModBlocks.OSMIUM_LOG.get().asItem())
+                .add(ModBlocks.URANIUM_LOG.get().asItem())
+                .add(ModBlocks.FLUORITE_LOG.get().asItem())
                 ;
 
         this.tag(ItemTags.LEAVES)
@@ -58,6 +63,11 @@ public class ModItemTagProvider extends ItemTagsProvider {
                 .add(ModBlocks.QUARTZ_LEAVES.get().asItem())
                 .add(ModBlocks.LAPIS_LEAVES.get().asItem())
                 .add(ModBlocks.AMETHYST_LEAVES.get().asItem())
+                .add(ModBlocks.TIN_LEAVES.get().asItem())
+                .add(ModBlocks.LEAD_LEAVES.get().asItem())
+                .add(ModBlocks.OSMIUM_LEAVES.get().asItem())
+                .add(ModBlocks.URANIUM_LEAVES.get().asItem())
+                .add(ModBlocks.FLUORITE_LEAVES.get().asItem())
                 ;
     }
 }

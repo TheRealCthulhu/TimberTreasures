@@ -3,52 +3,199 @@
     "timbertreasures:amethyst_acorn": {
       "chance": 0.3
     },
+    "timbertreasures:amethyst_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:amethyst_sapling": {
+      "chance": 0.3
+    },
     "timbertreasures:bone_acorn": {
+      "chance": 0.3
+    },
+    "timbertreasures:bone_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:bone_sapling": {
       "chance": 0.3
     },
     "timbertreasures:clay_acorn": {
       "chance": 0.3
     },
+    "timbertreasures:clay_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:clay_sapling": {
+      "chance": 0.3
+    },
     "timbertreasures:coal_acorn": {
+      "chance": 0.3
+    },
+    "timbertreasures:coal_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:coal_sapling": {
       "chance": 0.3
     },
     "timbertreasures:copper_acorn": {
       "chance": 0.3
     },
+    "timbertreasures:copper_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:copper_sapling": {
+      "chance": 0.3
+    },
     "timbertreasures:diamond_acorn": {
+      "chance": 0.3
+    },
+    "timbertreasures:diamond_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:diamond_sapling": {
       "chance": 0.3
     },
     "timbertreasures:dirt_acorn": {
       "chance": 0.3
     },
+    "timbertreasures:dirt_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:dirt_sapling": {
+      "chance": 0.3
+    },
     "timbertreasures:emerald_acorn": {
+      "chance": 0.3
+    },
+    "timbertreasures:emerald_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:emerald_sapling": {
+      "chance": 0.3
+    },
+    "timbertreasures:fluorite_acorn": {
+      "chance": 0.3
+    },
+    "timbertreasures:fluorite_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:fluorite_sapling": {
       "chance": 0.3
     },
     "timbertreasures:gold_acorn": {
       "chance": 0.3
     },
+    "timbertreasures:gold_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:gold_sapling": {
+      "chance": 0.3
+    },
     "timbertreasures:gravel_acorn": {
+      "chance": 0.3
+    },
+    "timbertreasures:gravel_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:gravel_sapling": {
       "chance": 0.3
     },
     "timbertreasures:iron_acorn": {
       "chance": 0.3
     },
+    "timbertreasures:iron_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:iron_sapling": {
+      "chance": 0.3
+    },
     "timbertreasures:lapis_acorn": {
+      "chance": 0.3
+    },
+    "timbertreasures:lapis_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:lapis_sapling": {
+      "chance": 0.3
+    },
+    "timbertreasures:lead_acorn": {
+      "chance": 0.3
+    },
+    "timbertreasures:lead_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:lead_sapling": {
+      "chance": 0.3
+    },
+    "timbertreasures:osmium_acorn": {
+      "chance": 0.3
+    },
+    "timbertreasures:osmium_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:osmium_sapling": {
       "chance": 0.3
     },
     "timbertreasures:quartz_acorn": {
       "chance": 0.3
     },
+    "timbertreasures:quartz_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:quartz_sapling": {
+      "chance": 0.3
+    },
     "timbertreasures:redstone_acorn": {
+      "chance": 0.3
+    },
+    "timbertreasures:redstone_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:redstone_sapling": {
       "chance": 0.3
     },
     "timbertreasures:sand_acorn": {
       "chance": 0.3
     },
+    "timbertreasures:sand_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:sand_sapling": {
+      "chance": 0.3
+    },
     "timbertreasures:stone_acorn": {
       "chance": 0.3
     },
+    "timbertreasures:stone_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:stone_sapling": {
+      "chance": 0.3
+    },
     "timbertreasures:string_acorn": {
+      "chance": 0.3
+    },
+    "timbertreasures:string_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:string_sapling": {
+      "chance": 0.3
+    },
+    "timbertreasures:tin_acorn": {
+      "chance": 0.3
+    },
+    "timbertreasures:tin_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:tin_sapling": {
+      "chance": 0.3
+    },
+    "timbertreasures:uranium_acorn": {
+      "chance": 0.3
+    },
+    "timbertreasures:uranium_leaves": {
+      "chance": 0.3
+    },
+    "timbertreasures:uranium_sapling": {
       "chance": 0.3
     }
   }

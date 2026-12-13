@@ -85,6 +85,26 @@ public class ModItemModelProvider extends ItemModelProvider {
         basicItem(ModItems.AMETHYST_ACORN.get());
         basicItem(ModItems.AMETHYST_RESIN.get());
         saplingItem(ModBlocks.AMETHYST_SAPLING);
+
+        basicItem(ModItems.TIN_ACORN.get());
+        basicItem(ModItems.TIN_RESIN.get());
+        saplingItem(ModBlocks.TIN_SAPLING);
+
+        basicItem(ModItems.LEAD_ACORN.get());
+        basicItem(ModItems.LEAD_RESIN.get());
+        saplingItem(ModBlocks.LEAD_SAPLING);
+
+        basicItem(ModItems.OSMIUM_ACORN.get());
+        basicItem(ModItems.OSMIUM_RESIN.get());
+        saplingItem(ModBlocks.OSMIUM_SAPLING);
+
+        basicItem(ModItems.URANIUM_ACORN.get());
+        basicItem(ModItems.URANIUM_RESIN.get());
+        saplingItem(ModBlocks.URANIUM_SAPLING);
+
+        basicItem(ModItems.FLUORITE_ACORN.get());
+        basicItem(ModItems.FLUORITE_RESIN.get());
+        saplingItem(ModBlocks.FLUORITE_SAPLING);
     }
 
     private ItemModelBuilder saplingItem(DeferredBlock<Block> item) {

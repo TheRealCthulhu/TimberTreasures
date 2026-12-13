@@ -179,6 +179,41 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
                 createResourceLogDrops(ModItems.AMETHYST_RESIN, Items.OAK_LOG));
         add(ModBlocks.AMETHYST_LEAVES.get(),
                 createResourceLeavesDrops(ModItems.AMETHYST_ACORN, ModBlocks.AMETHYST_SAPLING.asItem(), ModBlocks.AMETHYST_LEAVES.get()));
+
+        dropSelf(ModBlocks.TIN_AMBER.get());
+        dropSelf(ModBlocks.TIN_SAPLING.get());
+        add(ModBlocks.TIN_LOG.get(),
+                createResourceLogDrops(ModItems.TIN_RESIN, Items.OAK_LOG));
+        add(ModBlocks.TIN_LEAVES.get(),
+                createResourceLeavesDrops(ModItems.TIN_ACORN, ModBlocks.TIN_SAPLING.asItem(), ModBlocks.TIN_LEAVES.get()));
+
+        dropSelf(ModBlocks.LEAD_AMBER.get());
+        dropSelf(ModBlocks.LEAD_SAPLING.get());
+        add(ModBlocks.LEAD_LOG.get(),
+                createResourceLogDrops(ModItems.LEAD_RESIN, Items.OAK_LOG));
+        add(ModBlocks.LEAD_LEAVES.get(),
+                createResourceLeavesDrops(ModItems.LEAD_ACORN, ModBlocks.LEAD_SAPLING.asItem(), ModBlocks.LEAD_LEAVES.get()));
+
+        dropSelf(ModBlocks.OSMIUM_AMBER.get());
+        dropSelf(ModBlocks.OSMIUM_SAPLING.get());
+        add(ModBlocks.OSMIUM_LOG.get(),
+                createResourceLogDrops(ModItems.OSMIUM_RESIN, Items.OAK_LOG));
+        add(ModBlocks.OSMIUM_LEAVES.get(),
+                createResourceLeavesDrops(ModItems.OSMIUM_ACORN, ModBlocks.OSMIUM_SAPLING.asItem(), ModBlocks.OSMIUM_LEAVES.get()));
+
+        dropSelf(ModBlocks.URANIUM_AMBER.get());
+        dropSelf(ModBlocks.URANIUM_SAPLING.get());
+        add(ModBlocks.URANIUM_LOG.get(),
+                createResourceLogDrops(ModItems.URANIUM_RESIN, Items.OAK_LOG));
+        add(ModBlocks.URANIUM_LEAVES.get(),
+                createResourceLeavesDrops(ModItems.URANIUM_ACORN, ModBlocks.URANIUM_SAPLING.asItem(), ModBlocks.URANIUM_LEAVES.get()));
+
+        dropSelf(ModBlocks.FLUORITE_AMBER.get());
+        dropSelf(ModBlocks.FLUORITE_SAPLING.get());
+        add(ModBlocks.FLUORITE_LOG.get(),
+                createResourceLogDrops(ModItems.FLUORITE_RESIN, Items.OAK_LOG));
+        add(ModBlocks.FLUORITE_LEAVES.get(),
+                createResourceLeavesDrops(ModItems.FLUORITE_ACORN, ModBlocks.FLUORITE_SAPLING.asItem(), ModBlocks.FLUORITE_LEAVES.get()));
     }
 
     protected LootTable.Builder createResourceLogDrops(DeferredItem<Item> resinItem, Item log) {

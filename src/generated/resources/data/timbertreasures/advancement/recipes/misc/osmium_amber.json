@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_osmium_acorn": {
+      "conditions": {
+        "items": [
+          {
+            "items": "timbertreasures:osmium_acorn"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "timbertreasures:osmium_amber"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_osmium_acorn"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "timbertreasures:osmium_amber"
+    ]
+  }
+}

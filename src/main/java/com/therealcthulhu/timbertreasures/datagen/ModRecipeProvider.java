@@ -488,5 +488,60 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .define('A', ModItems.LAPIS_ACORN.get())
                 .unlockedBy("has_lapis_acorn", has(ModItems.LAPIS_ACORN))
                 .save(recipeOutput);
+
+        //
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModBlocks.TIN_AMBER)
+                .pattern("ARA")
+                .pattern("RAR")
+                .pattern("ARA")
+                .define('A', ModItems.TIN_ACORN.get())
+                .define('R', ModItems.TIN_RESIN.get())
+                .unlockedBy("has_tin_acorn", has(ModItems.TIN_ACORN))
+                .save(recipeOutput);
+
+        //
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModBlocks.LEAD_AMBER)
+                .pattern("ARA")
+                .pattern("RAR")
+                .pattern("ARA")
+                .define('A', ModItems.LEAD_ACORN.get())
+                .define('R', ModItems.LEAD_RESIN.get())
+                .unlockedBy("has_lead_acorn", has(ModItems.LEAD_ACORN))
+                .save(recipeOutput);
+
+        //
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModBlocks.OSMIUM_AMBER)
+                .pattern("ARA")
+                .pattern("RAR")
+                .pattern("ARA")
+                .define('A', ModItems.OSMIUM_ACORN.get())
+                .define('R', ModItems.OSMIUM_RESIN.get())
+                .unlockedBy("has_osmium_acorn", has(ModItems.OSMIUM_ACORN))
+                .save(recipeOutput);
+
+        //
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModBlocks.URANIUM_AMBER)
+                .pattern("ARA")
+                .pattern("RAR")
+                .pattern("ARA")
+                .define('A', ModItems.URANIUM_ACORN.get())
+                .define('R', ModItems.URANIUM_RESIN.get())
+                .unlockedBy("has_uranium_acorn", has(ModItems.URANIUM_ACORN))
+                .save(recipeOutput);
+
+        //
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModBlocks.FLUORITE_AMBER)
+                .pattern("ARA")
+                .pattern("RAR")
+                .pattern("ARA")
+                .define('A', ModItems.FLUORITE_ACORN.get())
+                .define('R', ModItems.FLUORITE_RESIN.get())
+                .unlockedBy("has_fluorite_acorn", has(ModItems.FLUORITE_ACORN))
+                .save(recipeOutput);
     }
 }

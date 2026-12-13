@@ -16,6 +16,11 @@
     "timbertreasures:emerald_log",
     "timbertreasures:quartz_log",
     "timbertreasures:lapis_log",
-    "timbertreasures:amethyst_log"
+    "timbertreasures:amethyst_log",
+    "timbertreasures:tin_log",
+    "timbertreasures:lead_log",
+    "timbertreasures:osmium_log",
+    "timbertreasures:uranium_log",
+    "timbertreasures:fluorite_log"
   ]
 }

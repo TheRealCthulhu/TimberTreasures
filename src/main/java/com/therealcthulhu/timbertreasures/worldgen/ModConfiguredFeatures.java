@@ -151,6 +151,41 @@ public class ModConfiguredFeatures {
                 new BlobFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), 3),
                 new TwoLayersFeatureSize(1, 0, 2)).build()
         );
+        register(context, TIN_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(ModBlocks.TIN_LOG.get()),
+                new StraightTrunkPlacer(4, 2, 0),
+                BlockStateProvider.simple(ModBlocks.TIN_LEAVES.get()),
+                new BlobFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), 3),
+                new TwoLayersFeatureSize(1, 0, 2)).build()
+        );
+        register(context, LEAD_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(ModBlocks.LEAD_LOG.get()),
+                new StraightTrunkPlacer(4, 2, 0),
+                BlockStateProvider.simple(ModBlocks.LEAD_LEAVES.get()),
+                new BlobFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), 3),
+                new TwoLayersFeatureSize(1, 0, 2)).build()
+        );
+        register(context, OSMIUM_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(ModBlocks.OSMIUM_LOG.get()),
+                new StraightTrunkPlacer(4, 2, 0),
+                BlockStateProvider.simple(ModBlocks.OSMIUM_LEAVES.get()),
+                new BlobFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), 3),
+                new TwoLayersFeatureSize(1, 0, 2)).build()
+        );
+        register(context, URANIUM_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(ModBlocks.URANIUM_LOG.get()),
+                new StraightTrunkPlacer(4, 2, 0),
+                BlockStateProvider.simple(ModBlocks.URANIUM_LEAVES.get()),
+                new BlobFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), 3),
+                new TwoLayersFeatureSize(1, 0, 2)).build()
+        );
+        register(context, FLUORITE_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(ModBlocks.FLUORITE_LOG.get()),
+                new StraightTrunkPlacer(4, 2, 0),
+                BlockStateProvider.simple(ModBlocks.FLUORITE_LEAVES.get()),
+                new BlobFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), 3),
+                new TwoLayersFeatureSize(1, 0, 2)).build()
+        );
 
     }
 
@@ -182,4 +217,9 @@ public class ModConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> QUARTZ_KEY = registerKey("quartz_resource");
     public static final ResourceKey<ConfiguredFeature<?, ?>> AMETHYST_KEY = registerKey("amethyst_resource");
     public static final ResourceKey<ConfiguredFeature<?, ?>> EMERALD_KEY = registerKey("emerald_resource");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> FLUORITE_KEY = registerKey("fluorite_resource");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> LEAD_KEY = registerKey("lead_resource");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> OSMIUM_KEY = registerKey("osmium_resource");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> TIN_KEY = registerKey("tin_resource");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> URANIUM_KEY = registerKey("uranium_resource");
 }

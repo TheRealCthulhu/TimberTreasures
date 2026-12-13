@@ -118,6 +118,41 @@
   "item.timbertreasures.amethyst_acorn": "Amethyst Acorn",
   "item.timbertreasures.amethyst_resin": "Amethyst Resin",
 
+  "block.timbertreasures.tin_amber": "Tin Amber",
+  "block.timbertreasures.tin_log": "Tin Log",
+  "block.timbertreasures.tin_leaves": "Tin Leaves",
+  "block.timbertreasures.tin_sapling": "Tin Sapling",
+  "item.timbertreasures.tin_acorn": "Tin Acorn",
+  "item.timbertreasures.tin_resin": "Tin Resin",
+
+  "block.timbertreasures.lead_amber": "Lead Amber",
+  "block.timbertreasures.lead_log": "Lead Log",
+  "block.timbertreasures.lead_leaves": "Lead Leaves",
+  "block.timbertreasures.lead_sapling": "Lead Sapling",
+  "item.timbertreasures.lead_acorn": "Lead Acorn",
+  "item.timbertreasures.lead_resin": "Lead Resin",
+
+  "block.timbertreasures.osmium_amber": "Osmium Amber",
+  "block.timbertreasures.osmium_log": "Osmium Log",
+  "block.timbertreasures.osmium_leaves": "Osmium Leaves",
+  "block.timbertreasures.osmium_sapling": "Osmium Sapling",
+  "item.timbertreasures.osmium_acorn": "Osmium Acorn",
+  "item.timbertreasures.osmium_resin": "Osmium Resin",
+
+  "block.timbertreasures.uranium_amber": "Uranium Amber",
+  "block.timbertreasures.uranium_log": "Uranium Log",
+  "block.timbertreasures.uranium_leaves": "Uranium Leaves",
+  "block.timbertreasures.uranium_sapling": "Uranium Sapling",
+  "item.timbertreasures.uranium_acorn": "Uranium Acorn",
+  "item.timbertreasures.uranium_resin": "Uranium Resin",
+
+  "block.timbertreasures.fluorite_amber": "Fluorite Amber",
+  "block.timbertreasures.fluorite_log": "Fluorite Log",
+  "block.timbertreasures.fluorite_leaves": "Fluorite Leaves",
+  "block.timbertreasures.fluorite_sapling": "Fluorite Sapling",
+  "item.timbertreasures.fluorite_acorn": "Fluorite Acorn",
+  "item.timbertreasures.fluorite_resin": "Fluorite Resin",
+
 
 
   "creativetab.timbertreasures.timber_treasures": "Timber Treasures",

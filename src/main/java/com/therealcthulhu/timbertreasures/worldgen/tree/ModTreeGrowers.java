@@ -55,6 +55,21 @@ public class ModTreeGrowers {
     public static final TreeGrower QUARTZ_TREE = new TreeGrower(TimberTreasures.MOD_ID + ":quartz_tree",
             Optional.empty(), Optional.of(ModConfiguredFeatures.QUARTZ_KEY), Optional.empty());
 
+    public static final TreeGrower LEAD_TREE = new TreeGrower(TimberTreasures.MOD_ID + ":lead_tree",
+            Optional.empty(), Optional.of(ModConfiguredFeatures.LEAD_KEY), Optional.empty());
+
+    public static final TreeGrower URANIUM_TREE = new TreeGrower(TimberTreasures.MOD_ID + ":uranium_tree",
+            Optional.empty(), Optional.of(ModConfiguredFeatures.URANIUM_KEY), Optional.empty());
+
+    public static final TreeGrower FLUORITE_TREE = new TreeGrower(TimberTreasures.MOD_ID + ":fluorite_tree",
+            Optional.empty(), Optional.of(ModConfiguredFeatures.FLUORITE_KEY), Optional.empty());
+
+    public static final TreeGrower OSMIUM_TREE = new TreeGrower(TimberTreasures.MOD_ID + ":osmium_tree",
+            Optional.empty(), Optional.of(ModConfiguredFeatures.OSMIUM_KEY), Optional.empty());
+
+    public static final TreeGrower TIN_TREE = new TreeGrower(TimberTreasures.MOD_ID + ":tin_tree",
+            Optional.empty(), Optional.of(ModConfiguredFeatures.TIN_KEY), Optional.empty());
+
     public static final TreeGrower AMETHYST_TREE = new TreeGrower(TimberTreasures.MOD_ID + ":amethyst_tree",
             Optional.empty(), Optional.of(ModConfiguredFeatures.AMETHYST_KEY), Optional.empty());
 }

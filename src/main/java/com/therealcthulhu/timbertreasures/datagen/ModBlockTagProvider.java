@@ -36,6 +36,11 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.QUARTZ_LOG.get())
                 .add(ModBlocks.LAPIS_LOG.get())
                 .add(ModBlocks.AMETHYST_LOG.get())
+                .add(ModBlocks.TIN_LOG.get())
+                .add(ModBlocks.LEAD_LOG.get())
+                .add(ModBlocks.OSMIUM_LOG.get())
+                .add(ModBlocks.URANIUM_LOG.get())
+                .add(ModBlocks.FLUORITE_LOG.get())
         ;
 
         tag(BlockTags.MINEABLE_WITH_HOE)
@@ -56,6 +61,11 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.QUARTZ_LEAVES.get())
                 .add(ModBlocks.LAPIS_LEAVES.get())
                 .add(ModBlocks.AMETHYST_LEAVES.get())
+                .add(ModBlocks.TIN_LEAVES.get())
+                .add(ModBlocks.LEAD_LEAVES.get())
+                .add(ModBlocks.OSMIUM_LEAVES.get())
+                .add(ModBlocks.URANIUM_LEAVES.get())
+                .add(ModBlocks.FLUORITE_LEAVES.get())
         ;
 
         tag(BlockTags.LEAVES)
@@ -76,6 +86,11 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.QUARTZ_LEAVES.get())
                 .add(ModBlocks.LAPIS_LEAVES.get())
                 .add(ModBlocks.AMETHYST_LEAVES.get())
+                .add(ModBlocks.TIN_LEAVES.get())
+                .add(ModBlocks.LEAD_LEAVES.get())
+                .add(ModBlocks.OSMIUM_LEAVES.get())
+                .add(ModBlocks.URANIUM_LEAVES.get())
+                .add(ModBlocks.FLUORITE_LEAVES.get())
         ;
 
         this.tag(BlockTags.LOGS_THAT_BURN)
@@ -96,6 +111,11 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.QUARTZ_LOG.get())
                 .add(ModBlocks.LAPIS_LOG.get())
                 .add(ModBlocks.AMETHYST_LOG.get())
+                .add(ModBlocks.TIN_LOG.get())
+                .add(ModBlocks.LEAD_LOG.get())
+                .add(ModBlocks.OSMIUM_LOG.get())
+                .add(ModBlocks.URANIUM_LOG.get())
+                .add(ModBlocks.FLUORITE_LOG.get())
         ;
     }
 }

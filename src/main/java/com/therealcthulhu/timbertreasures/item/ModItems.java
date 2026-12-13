@@ -104,6 +104,36 @@ public class ModItems {
             () -> new Item(new Item.Properties()));
 
 
+    public static final DeferredItem<Item> TIN_ACORN = ITEMS.register("tin_acorn",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> TIN_RESIN = ITEMS.register("tin_resin",
+            () -> new Item(new Item.Properties()));
+
+
+    public static final DeferredItem<Item> OSMIUM_ACORN = ITEMS.register("osmium_acorn",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> OSMIUM_RESIN = ITEMS.register("osmium_resin",
+            () -> new Item(new Item.Properties()));
+
+
+    public static final DeferredItem<Item> URANIUM_ACORN = ITEMS.register("uranium_acorn",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> URANIUM_RESIN = ITEMS.register("uranium_resin",
+            () -> new Item(new Item.Properties()));
+
+
+    public static final DeferredItem<Item> FLUORITE_ACORN = ITEMS.register("fluorite_acorn",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> FLUORITE_RESIN = ITEMS.register("fluorite_resin",
+            () -> new Item(new Item.Properties()));
+
+
+    public static final DeferredItem<Item> LEAD_ACORN = ITEMS.register("lead_acorn",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> LEAD_RESIN = ITEMS.register("lead_resin",
+            () -> new Item(new Item.Properties()));
+
+
 
 
     public static void register(IEventBus eventBus)  {

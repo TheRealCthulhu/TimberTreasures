@@ -500,6 +500,146 @@ public class ModBlocks {
                 }
             });
 
+    //Tin Tree
+    public static final DeferredBlock<Block> TIN_AMBER = registerBlock("tin_amber",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(2.0f).sound(SoundType.GLASS)));
+
+    public static final DeferredBlock<Block> TIN_LOG = registerBlock("tin_log",
+            () -> new ModFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)));
+
+    public static final DeferredBlock<Block> TIN_SAPLING = registerBlock("tin_sapling",
+            () -> new SaplingBlock(ModTreeGrowers.TIN_TREE, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
+    public static final DeferredBlock<Block> TIN_LEAVES = registerBlock("tin_leaves",
+            () -> new LeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)) {
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return true;
+                }
+
+                @Override
+                public int getFlammability(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return 60;
+                }
+
+                @Override
+                public int getFireSpreadSpeed(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return 30;
+                }
+            });
+
+    //Lead Tree
+    public static final DeferredBlock<Block> LEAD_AMBER = registerBlock("lead_amber",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(2.0f).sound(SoundType.GLASS)));
+
+    public static final DeferredBlock<Block> LEAD_LOG = registerBlock("lead_log",
+            () -> new ModFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)));
+
+    public static final DeferredBlock<Block> LEAD_SAPLING = registerBlock("lead_sapling",
+            () -> new SaplingBlock(ModTreeGrowers.LEAD_TREE, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
+    public static final DeferredBlock<Block> LEAD_LEAVES = registerBlock("lead_leaves",
+            () -> new LeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)) {
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return true;
+                }
+
+                @Override
+                public int getFlammability(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return 60;
+                }
+
+                @Override
+                public int getFireSpreadSpeed(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return 30;
+                }
+            });
+
+    //Osmium Tree
+    public static final DeferredBlock<Block> OSMIUM_AMBER = registerBlock("osmium_amber",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(2.0f).sound(SoundType.GLASS)));
+
+    public static final DeferredBlock<Block> OSMIUM_LOG = registerBlock("osmium_log",
+            () -> new ModFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)));
+
+    public static final DeferredBlock<Block> OSMIUM_SAPLING = registerBlock("osmium_sapling",
+            () -> new SaplingBlock(ModTreeGrowers.OSMIUM_TREE, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
+    public static final DeferredBlock<Block> OSMIUM_LEAVES = registerBlock("osmium_leaves",
+            () -> new LeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)) {
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return true;
+                }
+
+                @Override
+                public int getFlammability(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return 60;
+                }
+
+                @Override
+                public int getFireSpreadSpeed(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return 30;
+                }
+            });
+
+    //Uranium Tree
+    public static final DeferredBlock<Block> URANIUM_AMBER = registerBlock("uranium_amber",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(2.0f).sound(SoundType.GLASS)));
+
+    public static final DeferredBlock<Block> URANIUM_LOG = registerBlock("uranium_log",
+            () -> new ModFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)));
+
+    public static final DeferredBlock<Block> URANIUM_SAPLING = registerBlock("uranium_sapling",
+            () -> new SaplingBlock(ModTreeGrowers.URANIUM_TREE, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
+    public static final DeferredBlock<Block> URANIUM_LEAVES = registerBlock("uranium_leaves",
+            () -> new LeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)) {
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return true;
+                }
+
+                @Override
+                public int getFlammability(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return 60;
+                }
+
+                @Override
+                public int getFireSpreadSpeed(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return 30;
+                }
+            });
+
+    //Fluorite Tree
+    public static final DeferredBlock<Block> FLUORITE_AMBER = registerBlock("fluorite_amber",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(2.0f).sound(SoundType.GLASS)));
+
+    public static final DeferredBlock<Block> FLUORITE_LOG = registerBlock("fluorite_log",
+            () -> new ModFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)));
+
+    public static final DeferredBlock<Block> FLUORITE_SAPLING = registerBlock("fluorite_sapling",
+            () -> new SaplingBlock(ModTreeGrowers.FLUORITE_TREE, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
+    public static final DeferredBlock<Block> FLUORITE_LEAVES = registerBlock("fluorite_leaves",
+            () -> new LeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)) {
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return true;
+                }
+
+                @Override
+                public int getFlammability(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return 60;
+                }
+
+                @Override
+                public int getFireSpreadSpeed(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return 30;
+                }
+            });
+
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {

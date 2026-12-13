@@ -16,6 +16,11 @@
     "timbertreasures:emerald_leaves",
     "timbertreasures:quartz_leaves",
     "timbertreasures:lapis_leaves",
-    "timbertreasures:amethyst_leaves"
+    "timbertreasures:amethyst_leaves",
+    "timbertreasures:tin_leaves",
+    "timbertreasures:lead_leaves",
+    "timbertreasures:osmium_leaves",
+    "timbertreasures:uranium_leaves",
+    "timbertreasures:fluorite_leaves"
   ]
 }

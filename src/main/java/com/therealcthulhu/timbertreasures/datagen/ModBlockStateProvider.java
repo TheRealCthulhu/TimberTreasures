@@ -121,6 +121,36 @@ public class ModBlockStateProvider extends BlockStateProvider {
         blockItem(ModBlocks.AMETHYST_LOG);
         saplingBlock(ModBlocks.AMETHYST_SAPLING);
         leavesBlock(ModBlocks.AMETHYST_LEAVES);
+
+        blockWithItem(ModBlocks.TIN_AMBER);
+        logBlock((RotatedPillarBlock)ModBlocks.TIN_LOG.get());
+        blockItem(ModBlocks.TIN_LOG);
+        saplingBlock(ModBlocks.TIN_SAPLING);
+        leavesBlock(ModBlocks.TIN_LEAVES);
+
+        blockWithItem(ModBlocks.LEAD_AMBER);
+        logBlock((RotatedPillarBlock)ModBlocks.LEAD_LOG.get());
+        blockItem(ModBlocks.LEAD_LOG);
+        saplingBlock(ModBlocks.LEAD_SAPLING);
+        leavesBlock(ModBlocks.LEAD_LEAVES);
+
+        blockWithItem(ModBlocks.OSMIUM_AMBER);
+        logBlock((RotatedPillarBlock)ModBlocks.OSMIUM_LOG.get());
+        blockItem(ModBlocks.OSMIUM_LOG);
+        saplingBlock(ModBlocks.OSMIUM_SAPLING);
+        leavesBlock(ModBlocks.OSMIUM_LEAVES);
+
+        blockWithItem(ModBlocks.URANIUM_AMBER);
+        logBlock((RotatedPillarBlock)ModBlocks.URANIUM_LOG.get());
+        blockItem(ModBlocks.URANIUM_LOG);
+        saplingBlock(ModBlocks.URANIUM_SAPLING);
+        leavesBlock(ModBlocks.URANIUM_LEAVES);
+
+        blockWithItem(ModBlocks.FLUORITE_AMBER);
+        logBlock((RotatedPillarBlock)ModBlocks.FLUORITE_LOG.get());
+        blockItem(ModBlocks.FLUORITE_LOG);
+        saplingBlock(ModBlocks.FLUORITE_SAPLING);
+        leavesBlock(ModBlocks.FLUORITE_LEAVES);
     }
 
 
